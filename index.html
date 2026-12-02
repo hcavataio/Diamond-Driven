@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diamond Driven Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stage">
+    <!-- Presenter panel: visible beside the phone on wider screens -->
+    <aside class="presenter" aria-label="Prototype controls">
+      <div class="presenter-brand"><img src="assets/logo-horizontal.png" alt="Diamond Driven"></div>
+      <h1>Choose a role</h1>
+      <p class="presenter-lede">Jump straight into each user's experience, or start from the home screen to walk the full log-in flow.</p>
+      <div class="role-cards" id="roleCards"></div>
+      <div class="presenter-actions">
+        <button class="ghost-btn" type="button" data-act="restart">Start at home screen</button>
+        <button class="ghost-btn" type="button" data-act="reset">Reset sample data</button>
+      </div>
+      <p class="presenter-note">Interactive prototype built from the High Fidelity – Final wireframes · sample data for the KM Junior Lasers 2026 season</p>
+    </aside>
+
+    <!-- The mobile app (393 × 852 screen, matching the Figma frames) -->
+    <div class="phone-wrap" id="phoneWrap">
+      <div class="phone" aria-label="iPhone 16 preview">
+        <span class="btn-side b-action"></span><span class="btn-side b-volup"></span><span class="btn-side b-voldn"></span><span class="btn-side b-power"></span><span class="btn-side b-camera"></span>
+        <div class="phone-screen" id="screen">
+          <div class="app" id="app"></div>
+          <div class="statusbar" aria-hidden="true"><span>9:41</span><span class="sb-icons">
+            <svg width="19" height="12" viewBox="0 0 19 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><path d="M8.5 2.4c2.3 0 4.4.9 6 2.4l1.2-1.2A10.2 10.2 0 0 0 8.5.7 10.2 10.2 0 0 0 1.3 3.6l1.2 1.2a8.5 8.5 0 0 1 6-2.4zm0 3.4c1.4 0 2.6.5 3.6 1.4l1.2-1.2a6.8 6.8 0 0 0-9.6 0l1.2 1.2c1-.9 2.2-1.4 3.6-1.4zm0 3.4c.5 0 1 .2 1.3.5L8.5 11 7.2 9.7c.3-.3.8-.5 1.3-.5z"/></svg>
+            <svg width="27" height="13" viewBox="0 0 27 13" fill="none"><rect x=".5" y=".5" width="23" height="12" rx="3.5" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2" fill="currentColor"/><path d="M25 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".5"/></svg></span></div>
+          <div class="island" aria-hidden="true"></div>
+          <div class="homebar" aria-hidden="true"></div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
